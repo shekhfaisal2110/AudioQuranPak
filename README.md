@@ -30,7 +30,6 @@ Here are some of the Surahs available in the collection:
 | 5        | Al-Maidah | The Table Spread | 120            | ./Surahmp3/005.mp3 | 00:45:30 |
 | 76       | Al-Insan  | Man           | 31              | ./Surahmp3/076.mp3 | 00:08:15 |
 | 77       | Al-Mursalat | The Emissaries | 50            | ./Surahmp3/077.mp3 | 00:14:50 |
-| 78       | An-Naba   | The Tidings   | 40              | ./Surahmp3/078.mp3 | 00:11:12 |
 | ...      | ...        | ...           | ...             | ...             | ...       |
 
 ---
